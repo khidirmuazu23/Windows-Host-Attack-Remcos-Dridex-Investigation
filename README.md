@@ -2,8 +2,11 @@
 SOC Investigation: Windows Host infected with Dridex + Remcos RAT on 2019-03-19. Sguil IDS triage, Kibana log hunting, Wireshark file extraction, Talos &amp; VirusTotal verification. Full IOCs + MITRE ATT&amp;CK + Remediation.
 
 **Analyst:** Khidir Muazu
+
 **Environment:** Security Onion | Sguil | Wireshark | Kibana | Cisco Talos
+
 **Victim:** Bobby-Tiger-PC — 10.0.90.215 — littletigers.info
+
 **Traffic Date:** 19 March 2019, 01:45 - 01:49 UTC
 
 ---
